@@ -18,7 +18,6 @@ interface NotesState {
   addOrUpdateNote: () => void;
   selectNote: (index: number) => void;
 }
-
 const useNotesStore = create<NotesState>((set) => ({
   notes: [],
   search: "",
@@ -52,7 +51,7 @@ const useNotesStore = create<NotesState>((set) => ({
       return {
         notes: updatedNotes,
         editorContent: "",
-        noteColor: "#fff",
+        noteColor: "#ffffff",
         currentNoteIndex: null,
       };
     }),
